@@ -1,16 +1,13 @@
-## Hi there 👋
+### Akash Sharma
 
-<!--
-**AkashSharma17/AkashSharma17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst focused on building end-to-end data pipelines with Python — data cleaning, feature engineering, KPI computation, and visualization.
 
-Here are some ideas to get you started:
+**Tech:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL basics, Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+
+- [Ecommerce Sales Analysis Pipeline](https://github.com/AkashSharma17/ecommerce-sales-analysis) — Cleans raw ecommerce order data, engineers revenue and time-based features, and generates business KPIs and visualizations.
+- [Retail Sales Analytics Dashboard](https://github.com/AkashSharma17/retail-sales-analytics-dashboard) — Tracks retail sales performance and visualizes trends across products and time periods.
+- [Real Estate Data Pipeline](https://github.com/AkashSharma17/RealEstate_Pipeline) — Modular pipeline for cleaning and analyzing real estate listing data.
+
+**Contact:** akashsharma8.dev@gmail.com
