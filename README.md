@@ -14,5 +14,5 @@ I am a **Data Analyst** focused on transforming raw datasets into clean, structu
 - **[Retail Sales Analytics Dashboard](https://github.com/AkashSharma17/retail-sales-analytics-dashboard)** — Retail sales data cleaning and visual performance reporting.
 
 #### Connect With Me
-- **Tableau Public:** [Paste Your Tableau Public Profile Link Here]
-- **LinkedIn:** [Paste Your LinkedIn Profile Link Here]
+- **Tableau Public:** [View Interactive Dashboards](https://public.tableau.com/app/profile/akash.sharma8)
+- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/akash-sharma-60b593422)
