@@ -1,13 +1,18 @@
-### Akash Sharma
+### Hi, I'm Akash Sharma 👋
 
-Aspiring Data Analyst focused on building end-to-end data pipelines with Python — data cleaning, feature engineering, KPI computation, and visualization.
+I am a **Data Analyst** focused on transforming raw datasets into clean, structured insights and interactive business intelligence dashboards.
 
-**Tech:** Python (Pandas, NumPy, Matplotlib, Seaborn), SQL basics, Git & GitHub
+#### Core Skills & Tools
+- **Business Intelligence & Visualization:** Tableau Public, KPI Design, Interactive Filtering & Parameters
+- **Data Analysis & Wrangling:** Python (Pandas), Data Cleaning, Exploratory Data Analysis (EDA)
+- **Databases & Querying:** SQL (Database Design, Joins, Aggregations, Filtering)
 
-**Projects**
+#### Featured Projects
+- **[US Real Estate Valuation & Pricing Insights](https://github.com/AkashSharma17/us-real-estate-valuation-dashboard)** — Interactive Tableau dashboard analyzing property pricing, price per sq. ft., and bedroom-level trends across 8 major US cities.
+- **[HR Analytics Dashboard](https://github.com/AkashSharma17/hr-analytics-dashboard)** — Interactive Tableau dashboard tracking employee attrition and workforce KPIs.
+- **[E-Commerce Sales Analysis](https://github.com/AkashSharma17/ecommerce-sales-analysis)** — End-to-end sales data cleaning, feature engineering, and KPI reporting pipeline.
+- **[Retail Sales Analytics Dashboard](https://github.com/AkashSharma17/retail-sales-analytics-dashboard)** — Retail sales data cleaning and visual performance reporting.
 
-- [Ecommerce Sales Analysis Pipeline](https://github.com/AkashSharma17/ecommerce-sales-analysis) — Cleans raw ecommerce order data, engineers revenue and time-based features, and generates business KPIs and visualizations.
-- [Retail Sales Analytics Dashboard](https://github.com/AkashSharma17/retail-sales-analytics-dashboard) — Tracks retail sales performance and visualizes trends across products and time periods.
-- [Real Estate Data Pipeline](https://github.com/AkashSharma17/RealEstate_Pipeline) — Modular pipeline for cleaning and analyzing real estate listing data.
-
-**Contact:** akashsharma8.dev@gmail.com
+#### Connect With Me
+- **Tableau Public:** [Paste Your Tableau Public Profile Link Here]
+- **LinkedIn:** [Paste Your LinkedIn Profile Link Here]
